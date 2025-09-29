@@ -17,10 +17,12 @@ export default function HomePage() {
           <span>#Code</span>
         </div>
 
-        {/* ปุ่มเชื่อมไป Chat */}
-        <Link href="/chat">
-          <button className="btn">Try it now</button>
-        </Link>
+        {/* Buttons */}
+        <div style={{ display: "flex", gap: "1rem", marginTop: "2rem" }}>
+          <Link href="/chat">
+            <button className="btn">Try it now</button>
+          </Link>
+        </div>
       </main>
     </div>
   );

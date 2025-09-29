@@ -18,7 +18,8 @@ export default function Sidebar() {
           padding: "16px",
           borderBottom: "1px solid #ddd"
         }}>
-          <img src="/logo.png" alt="Logo" width="24" height="24" />
+          {/* Cat emoji */}
+          <span style={{ fontSize: "24px" }}>🐱</span>
           <span><b>SOJU AI</b></span>
         </div>
 
